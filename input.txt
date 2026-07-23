@@ -1,0 +1,21 @@
+Hello there! This is a test file for email address extraction.
+Here is a normal email: contact@domain.com
+And another one on the same line: admin@domain.com and test.user+label@sub.domain.co.uk.
+
+Let's add some duplicate emails to test de-duplication:
+contact@domain.com
+admin@domain.com
+Another duplicate: admin@domain.com but uppercase: ADMIN@domain.com (emails are case-insensitive, so we should clean them).
+
+Invalid emails should be ignored by the regex, for example:
+hello@world
+@domain.com
+name@.com
+name@domain
+name@domain.c
+
+Let's see if the script extracts them successfully.
+contact@domain.com
+info@company.org
+support@company.org
+info@company.org

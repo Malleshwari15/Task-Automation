@@ -1,0 +1,5 @@
+contact@domain.com
+admin@domain.com
+test.user+label@sub.domain.co.uk
+info@company.org
+support@company.org

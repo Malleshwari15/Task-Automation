@@ -1,0 +1,12 @@
+[2026-07-23 22:49:57] [INFO] [Image Organizer] - Created destination folder 'C:\Users\malle\Desktop\Tasks Automation with python scripts\Images'
+[2026-07-23 22:49:57] [INFO] [Image Organizer] - Moved file 'test_pic1.png' to 'C:\Users\malle\Desktop\Tasks Automation with python scripts\Images\test_pic1.png'
+[2026-07-23 22:49:57] [INFO] [Image Organizer] - Moved file 'test_pic2.jpg' to 'C:\Users\malle\Desktop\Tasks Automation with python scripts\Images\test_pic2.jpg'
+[2026-07-23 22:49:57] [INFO] [Image Organizer] - Image organization completed. Total files moved: 2
+[2026-07-23 22:49:57] [INFO] [Email Extractor] - Extracted 5 unique emails (from 11 total matches) and saved to 'C:\Users\malle\Desktop\Tasks Automation with python scripts\emails.txt'.
+[2026-07-23 22:49:58] [INFO] [Web Scraper] - Successfully scraped URL 'https://www.google.com' -> 'Google'
+[2026-07-23 22:49:58] [ERROR] [Web Scraper] - Failed to connect to server at 'https://this-website-does-not-exist-12345.com'. Please check the URL or your internet connection.
+[2026-07-23 22:52:42] [INFO] [Main Controller] - Task automation tool started.
+[2026-07-23 22:53:10] [INFO] [Web Scraper] - Successfully scraped URL 'https://google.com' -> 'Google'
+[2026-07-23 22:54:05] [INFO] [Image Organizer] - Image organization completed. Total files moved: 0
+[2026-07-23 22:54:25] [INFO] [Email Extractor] - Extracted 5 unique emails (from 11 total matches) and saved to 'C:\Users\malle\Desktop\Tasks Automation with python scripts\emails.txt'.
+[2026-07-23 22:54:44] [ERROR] [Web Scraper] - Failed to connect to server at 'https://meesho'. Please check the URL or your internet connection.
